@@ -1,0 +1,33 @@
+body{
+    background-color: gainsboro;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    padding: 24px;
+    background-color: white;
+}
+
+h1 {
+    font-size: 32px;
+    color: #172554;
+}
+
+header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+nav {
+    background-color: #172554;
+}
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
